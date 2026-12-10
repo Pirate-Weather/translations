@@ -100,6 +100,7 @@ template = {
     "clear": "klart",
     "no-precipitation": "ingen målbar nedbør",
     "mixed-precipitation": "blandet nedbør",
+    "possible-mixed-precipitation": "mulighed for blandet nedbør",
     "possible-very-light-precipitation": "mulighed for meget let nedbør",
     "very-light-precipitation": "meget let nedbør",
     "possible-light-precipitation": "mulighed for let nedbør",

@@ -88,6 +88,7 @@ template = {
     "clear": "αίθριος",
     "no-precipitation": "καθόλου υετός",
     "mixed-precipitation": "μικτός υετός",
+    "possible-mixed-precipitation": "πιθανός μικτός υετός",
     "possible-very-light-precipitation": "πιθανός ασθενής υετός",
     "very-light-precipitation": "ασθενής υετός",
     "possible-light-precipitation": "πιθανός ελαφρύς υετός",

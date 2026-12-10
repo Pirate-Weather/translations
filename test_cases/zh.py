@@ -227,4 +227,8 @@ cases = {
         ],
     ],
     "多云将持续到今天结束。": ["sentence", ["for-rest-of-day", "medium-clouds"]],
+    "可能有混合降水将持续一整天。": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

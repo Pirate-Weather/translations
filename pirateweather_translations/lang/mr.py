@@ -7,6 +7,7 @@ template = {
     "clear": "स्वच्छ",
     "no-precipitation": "पाऊस नाही",
     "mixed-precipitation": "मिश्र पर्जन्य",
+    "possible-mixed-precipitation": "मिश्र पर्जन्याची शक्यता",
     "possible-very-light-precipitation": "पावसाच्या हलक्या सरींची शक्यता",
     "very-light-precipitation": "अत्यल्प पाऊस",
     "possible-light-precipitation": "अत्यल्प पावसाची शक्यता",

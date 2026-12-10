@@ -119,6 +119,7 @@ template = {
     "clear": "pas",
     "no-precipitation": "udan la iha",
     "mixed-precipitation": "udan - maran kahur",
+    "possible-mixed-precipitation": "karik udan - maran kahur",
     "possible-very-light-precipitation": "karik udan uituan deit",
     "very-light-precipitation": "udan uituan",
     "possible-light-precipitation": "karik udan uituan",

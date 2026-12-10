@@ -242,4 +242,8 @@ cases = {
         "sentence",
         ["for-rest-of-day", "medium-clouds"],
     ],
+    "Terve päev on erinevate sademete võimalus.": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

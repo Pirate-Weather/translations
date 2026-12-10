@@ -123,6 +123,7 @@ template = {
     "clear": "kler",
     "no-precipitation": "kodhans vyth",
     "mixed-precipitation": "kodhans kemyskys",
+    "possible-mixed-precipitation": "kodhans kemyskys possybyl",
     "possible-very-light-precipitation": "kodhans skav possybyl",
     "very-light-precipitation": "kodhans pur skav",
     "possible-light-precipitation": "kodhans skav possybyl",

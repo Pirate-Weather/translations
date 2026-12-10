@@ -233,4 +233,8 @@ cases = {
         "sentence",
         ["for-rest-of-day", "medium-clouds"],
     ],
+    "Possibilidade de aguaceiros mistos até ao fim do dia.": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

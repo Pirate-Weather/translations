@@ -250,4 +250,8 @@ cases = {
         ],
     ],
     "Skyet resten av dagen.": ["sentence", ["for-rest-of-day", "medium-clouds"]],
+    "Sjanse for blandet nedbør i løpet av dagen.": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

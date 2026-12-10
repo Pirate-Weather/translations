@@ -230,4 +230,8 @@ cases = {
         ],
     ],
     "Облачно до края на деня.": ["sentence", ["for-rest-of-day", "medium-clouds"]],
+    "Възможни смесени превалявания през целия ден.": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

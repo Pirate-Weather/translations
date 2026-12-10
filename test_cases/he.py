@@ -243,4 +243,8 @@ cases = {
         ],
     ],
     "מעונן חלקית עד סוף היום.": ["sentence", ["for-rest-of-day", "medium-clouds"]],
+    "אפשרות למשקעים מעורבים לאורך היום.": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

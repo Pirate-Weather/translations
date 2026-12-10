@@ -137,6 +137,7 @@ template = {
     "clear": "בהיר",
     "no-precipitation": "ללא משקעים",
     "mixed-precipitation": "משקעים מעורבים",
+    "possible-mixed-precipitation": "אפשרות למשקעים מעורבים",
     "possible-very-light-precipitation": "אפשרות נמוך מאוד למשקעים",
     "very-light-precipitation": "משקעים קלים מאוד",
     "possible-light-precipitation": "אפשרות נמוך למשקעים",

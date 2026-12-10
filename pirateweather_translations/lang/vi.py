@@ -84,6 +84,7 @@ template = {
     "clear": "quang mây",
     "no-precipitation": "không mưa",
     "mixed-precipitation": "mưa rải rác",
+    "possible-mixed-precipitation": "có thể có mưa rải rác",
     "possible-very-light-precipitation": "có thể có mưa nhỏ",
     "very-light-precipitation": "mưa nhỏ",
     "possible-light-precipitation": "có thể có mưa nhẹ",

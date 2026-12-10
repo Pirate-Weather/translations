@@ -28,6 +28,7 @@ template = {
     "clear": "glan",
     "no-precipitation": "ní bheidh frasaíocht ann",
     "mixed-precipitation": "frasaíocht éagsúil",
+    "possible-mixed-precipitation": "seans ar frasaíocht éagsúil",
     "possible-very-light-precipitation": "seans ar frasaíocht an-éadrom",
     "very-light-precipitation": "frasaíocht an-éadrom",
     "possible-light-precipitation": "seans ar frasaíocht éadrom",

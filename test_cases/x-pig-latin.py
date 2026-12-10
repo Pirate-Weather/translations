@@ -245,4 +245,8 @@ cases = {
         "sentence",
         ["for-rest-of-day", "medium-clouds"],
     ],
+    "Ossiblepay ixedmay ecipitationpray oughoutthray ethay ayday.": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

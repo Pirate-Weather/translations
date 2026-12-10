@@ -238,4 +238,8 @@ cases = {
         ],
     ],
     "Molnigt resten av dagen.": ["sentence", ["for-rest-of-day", "medium-clouds"]],
+    "Möjligtvis blandad nederbörd under dagen.": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

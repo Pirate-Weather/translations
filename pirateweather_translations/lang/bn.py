@@ -7,6 +7,7 @@ template = {
     "clear": "পরিষ্কার",
     "no-precipitation": "বর্ষার সম্ভাবনা নেই",
     "mixed-precipitation": "বর্ষার মিশ্রিত সম্ভাবনা",
+    "possible-mixed-precipitation": "সম্ভাবিত মিশ্রিত বর্ষা",
     "possible-very-light-precipitation": "সম্ভাবিত হাল্কা বর্ষা",
     "very-light-precipitation": "হাল্কা বর্ষা",
     "possible-light-precipitation": "সম্ভাবিত হাল্কা বর্ষা",

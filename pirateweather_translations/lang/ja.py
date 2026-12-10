@@ -45,6 +45,7 @@ template = {
     "clear": "晴れ",
     "no-precipitation": "降水なし",
     "mixed-precipitation": "みぞれ",
+    "possible-mixed-precipitation": "みぞれの可能性あり",
     "possible-very-light-precipitation": "弱い降水の可能性あり",
     "very-light-precipitation": "弱い降水",
     "possible-light-precipitation": "弱い降水の可能性あり",

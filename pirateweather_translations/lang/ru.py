@@ -131,6 +131,7 @@ template = {
     "clear": "ясно",
     "no-precipitation": "без осадков",
     "mixed-precipitation": "смешанные осадки",
+    "possible-mixed-precipitation": "возможны смешанные осадки",
     "possible-very-light-precipitation": "возможны незначительные осадки",
     "very-light-precipitation": "незначительные осадки",
     "possible-light-precipitation": "возможны небольшие осадки",

@@ -121,6 +121,7 @@ template = {
     "clear": "Klar",
     "no-precipitation": "kein Niederschlag",
     "mixed-precipitation": "wechselnder Niederschlag",
+    "possible-mixed-precipitation": "wechselnder Niederschlag möglich",
     "possible-very-light-precipitation": "leichter Niederschlag möglich",
     "very-light-precipitation": "leichter Niederschlag",
     "possible-light-precipitation": "leichter Niederschlag möglich",

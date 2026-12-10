@@ -240,4 +240,8 @@ cases = {
         "sentence",
         ["for-rest-of-day", "medium-clouds"],
     ],
+    "Möguleiki á úrkomu með köflum yfir daginn.": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

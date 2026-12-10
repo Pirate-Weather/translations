@@ -353,6 +353,7 @@ template = {
     "clear": "صاف کریں",
     "no-precipitation": "کوئی ورن نہیں",
     "mixed-precipitation": "مخلوط ورن",
+    "possible-mixed-precipitation": "ممکنہ مخلوط ورن",
     "possible-very-light-precipitation": "ممکنہ ورن",
     "very-light-precipitation": "ہلکی ورن",
     "possible-light-precipitation": "ممکنہ ہلکی ورن",

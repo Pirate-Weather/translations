@@ -236,4 +236,8 @@ cases = {
         ],
     ],
     "बाकी दिन बादलों से आच्छादित": ["sentence", ["for-rest-of-day", "medium-clouds"]],
+    "सारे दिन संभावित मिश्रित वर्षा": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

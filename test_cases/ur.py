@@ -239,4 +239,8 @@ cases = {
         ],
     ],
     "باقی دن زیادہ تر ابر آلود": ["sentence", ["for-rest-of-day", "medium-clouds"]],
+    "پورے دن ممکنہ مخلوط ورن": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

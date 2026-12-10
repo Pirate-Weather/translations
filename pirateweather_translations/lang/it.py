@@ -114,6 +114,7 @@ template = {
     "clear": "sereno",
     "no-precipitation": "nessuna precipitazione",
     "mixed-precipitation": "precipitazioni miste",
+    "possible-mixed-precipitation": "possibilità di precipitazioni miste",
     "possible-very-light-precipitation": "possibilità di precipitazioni molto leggere",
     "very-light-precipitation": "precipitazioni molto leggere",
     "possible-light-precipitation": "possibilità di precipitazioni leggere",

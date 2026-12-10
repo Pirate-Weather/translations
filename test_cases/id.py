@@ -243,4 +243,8 @@ cases = {
         ],
     ],
     "Berawan sepanjang sisa hari.": ["sentence", ["for-rest-of-day", "medium-clouds"]],
+    "Kemungkinan hujan campuran selama sehari.": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

@@ -96,6 +96,7 @@ template = {
     "clear": "ясно",
     "no-precipitation": "без превалявания",
     "mixed-precipitation": "смесени превалявания",
+    "possible-mixed-precipitation": "възможни смесени превалявания",
     "possible-very-light-precipitation": "възможни незначителни превалявания",
     "very-light-precipitation": "незначителни превалявания",
     "possible-light-precipitation": "възможни леки превалявания",

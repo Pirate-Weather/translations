@@ -49,6 +49,7 @@ template = {
     "clear": "صافِ",
     "no-precipitation": "لا أمطار",
     "mixed-precipitation": "هطول أمطار وثلوج",
+    "possible-mixed-precipitation": "إحتمالية هطول أمطار وثلوج",
     "possible-very-light-precipitation": "إحتمالية هطول أمطار خفيفة",
     "very-light-precipitation": "أمطار خفيفة",
     "possible-light-precipitation": "إحتمالية هطول أمطار خفيفة",

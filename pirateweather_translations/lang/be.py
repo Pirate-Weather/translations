@@ -110,6 +110,7 @@ template = {
     "clear": "ясна",
     "no-precipitation": "без ападкаў",
     "mixed-precipitation": "змешаныя ападкі",
+    "possible-mixed-precipitation": "магчымы змешаныя ападкі",
     "possible-very-light-precipitation": "магчымы нязначныя ападкі",
     "very-light-precipitation": "нязначныя ападкі",
     "possible-light-precipitation": "магчымы невялікія ападкі",

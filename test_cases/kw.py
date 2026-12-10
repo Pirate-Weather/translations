@@ -262,4 +262,8 @@ cases = {
         "sentence",
         ["for-rest-of-day", "medium-clouds"],
     ],
+    "Kodhans kemyskys possybyl dres oll an jydh.": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

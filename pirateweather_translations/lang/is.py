@@ -73,6 +73,7 @@ template = {
     "clear": "heiðskýrt",
     "no-precipitation": "engin úrkoma",
     "mixed-precipitation": "úrkoma með köflum",
+    "possible-mixed-precipitation": "möguleiki á úrkomu með köflum",
     "possible-very-light-precipitation": "möguleiki á lítilsháttar úrkomu",
     "very-light-precipitation": "lítilsháttar úrkoma",
     "possible-light-precipitation": "möguleiki á smávægilegri úrkomu",

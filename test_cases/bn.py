@@ -227,4 +227,8 @@ cases = {
         ],
     ],
     "দিনের বাকি সময় প্রায় মেঘাছন্ন": ["sentence", ["for-rest-of-day", "medium-clouds"]],
+    "সারাদিন সম্ভাবিত মিশ্রিত বর্ষা": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

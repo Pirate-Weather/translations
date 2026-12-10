@@ -220,4 +220,8 @@ cases = {
         ],
     ],
     "Cymylog am weddill y dydd.": ["sentence", ["for-rest-of-day", "medium-clouds"]],
+    "Gwlybaniaeth cymysg yn bosib drwy’r dydd.": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

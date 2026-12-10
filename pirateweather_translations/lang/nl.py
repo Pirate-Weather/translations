@@ -133,6 +133,7 @@ template = {
     "clear": "helder",
     "no-precipitation": "geen neerslag",
     "mixed-precipitation": "wisselende neerslag",
+    "possible-mixed-precipitation": "mogelijk wisselende neerslag",
     "possible-very-light-precipitation": "mogelijk lichte neerslag",
     "very-light-precipitation": "lichte neerslag",
     "possible-light-precipitation": "mogelijk lichte neerslag",

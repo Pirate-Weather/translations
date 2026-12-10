@@ -102,6 +102,7 @@ template = {
     "clear": "ciel dégagé",
     "no-precipitation": "pas de précipitations",
     "mixed-precipitation": "précipitations mixtes",
+    "possible-mixed-precipitation": "précipitations mixtes possibles",
     "possible-very-light-precipitation": "très faibles précipitations possibles",
     "very-light-precipitation": "très faibles précipitations",
     "possible-light-precipitation": "faibles précipitations possibles",

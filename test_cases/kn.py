@@ -238,4 +238,8 @@ cases = {
         ],
     ],
     "ಹೆಚ್ಚಾಗಿ ಮೋಡ ದಿನದ ಉಳಿದ ಭಾಗದಲ್ಲಿ": ["sentence", ["for-rest-of-day", "medium-clouds"]],
+    "ಮಿಶ್ರಿತ ಸೋರುವಿಕೆ ಸಾಧ್ಯ ದಿನಪೂರ್ತಿ": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

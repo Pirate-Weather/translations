@@ -58,6 +58,7 @@ template = {
     "clear": "clar",
     "no-precipitation": "sense precipitacions",
     "mixed-precipitation": "precipitacions mixtes",
+    "possible-mixed-precipitation": "possibles precipitacions mixtes",
     "possible-very-light-precipitation": "possibles pluges lleugeres",
     "very-light-precipitation": "pluges lleugeres",
     "possible-light-precipitation": "possibles pluges lleugeres",

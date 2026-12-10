@@ -122,6 +122,7 @@ template = {
     "clear": "clear",
     "no-precipitation": "no precipitation",
     "mixed-precipitation": "mixed precipitation",
+    "possible-mixed-precipitation": "possible mixed precipitation",
     "possible-very-light-precipitation": "possible light precipitation",
     "very-light-precipitation": "light precipitation",
     "possible-light-precipitation": "possible light precipitation",

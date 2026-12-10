@@ -197,6 +197,7 @@ template = {
     "clear": "jasno",
     "no-precipitation": "bez zrážok",
     "mixed-precipitation": "zmiešané zrážky",
+    "possible-mixed-precipitation": "možnosť zmiešaných zrážok",
     "possible-very-light-precipitation": "možnosť veľmi slabých zrážok",
     "very-light-precipitation": "veľmi slabé zrážky",
     "possible-light-precipitation": "možnosť slabých zrážok",

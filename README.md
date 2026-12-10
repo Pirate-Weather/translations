@@ -291,6 +291,8 @@ would be `["during", "medium-rain", "next-wednesday"]`.)
 *   `"mixed-precipitation"`: Represents multiple types of precipitation, such
     as both rain and snow. Only used in "weekly precipitation summary" blocks;
     in all other cases, the predominate type of precipitation is used.
+*   `"possible-mixed-precipitation"`: The low-probability counterpart of
+    `"mixed-precipitation"` (e.g. "possible mixed precipitation").
 *   `GENERIC_TYPE`
 *   `RAIN_TYPE`
 *   `SLEET_TYPE`

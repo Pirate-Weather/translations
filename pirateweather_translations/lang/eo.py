@@ -109,6 +109,7 @@ template = {
     "clear": "klara ĉielo",
     "no-precipitation": "neniu precipitaĵo",
     "mixed-precipitation": "miksita precipitaĵo",
+    "possible-mixed-precipitation": "miksita precipitaĵo eblas",
     "possible-very-light-precipitation": "malforta precipitaĵo eblas",
     "very-light-precipitation": "malforta precipitaĵo",
     "possible-light-precipitation": "malforta precipitaĵo eblas",

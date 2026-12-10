@@ -62,6 +62,7 @@ template = {
     "clear": "despejado",
     "no-precipitation": "sin precipitaciones",
     "mixed-precipitation": "precipitación mixta",
+    "possible-mixed-precipitation": "posible precipitación mixta",
     "possible-very-light-precipitation": "posibles lluvias ligeras",
     "very-light-precipitation": "lluvias ligeras",
     "possible-light-precipitation": "posibles lluvias ligeras",

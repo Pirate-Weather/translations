@@ -250,4 +250,8 @@ cases = {
         "sentence",
         ["for-rest-of-day", "medium-clouds"],
     ],
+    "கலவையான நீர்க்கசிவுச் சாத்தியம் நாள் முழுவதும்": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }
