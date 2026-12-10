@@ -7,6 +7,7 @@ template = {
     "clear": "స్పష్టమైన",
     "no-precipitation": "వర్షపాతం లేదు",
     "mixed-precipitation": "మిశ్రమ వర్షపాతం",
+    "possible-mixed-precipitation": "సంభవించే మిశ్రమ వర్షపాతం",
     "possible-very-light-precipitation": "సంభవించే తేలికపాటి వర్షపాతం",
     "very-light-precipitation": "తేలికపాటి వర్షపాతం",
     "possible-light-precipitation": "కాగల తేలికపాటి వర్షపాతం",

@@ -65,6 +65,7 @@ template = {
     "clear": "derült",
     "no-precipitation": "csapadékmentes idő",
     "mixed-precipitation": "vegyes csapadék",
+    "possible-mixed-precipitation": "vegyes csapadék lehetséges",
     "possible-very-light-precipitation": "szitáló csapadék lehetséges",
     "very-light-precipitation": "szitáló csapadék",
     "possible-light-precipitation": "gyenge csapadék lehetséges",

@@ -227,4 +227,8 @@ cases = {
         ],
     ],
     "Облачно до конца дня.": ["sentence", ["for-rest-of-day", "medium-clouds"]],
+    "Возможны смешанные осадки в течение всего дня.": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

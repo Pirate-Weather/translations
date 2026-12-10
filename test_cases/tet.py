@@ -222,4 +222,8 @@ cases = {
         ],
     ],
     "Abu-abu to'o loron remata.": ["sentence", ["for-rest-of-day", "medium-clouds"]],
+    "Karik udan - maran kahur loron tomak.": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

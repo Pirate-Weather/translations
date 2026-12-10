@@ -235,4 +235,8 @@ cases = {
         "sentence",
         ["for-rest-of-day", "medium-clouds"],
     ],
+    "Précipitations mixtes possibles toute la journée.": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

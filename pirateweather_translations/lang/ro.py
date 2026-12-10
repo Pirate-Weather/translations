@@ -103,6 +103,7 @@ template = {
     "clear": "senin",
     "no-precipitation": "fără precipitații",
     "mixed-precipitation": "precipitații mixte",
+    "possible-mixed-precipitation": "posibile precipitații mixte",
     "possible-very-light-precipitation": "posibile precipitații foarte slabe",
     "very-light-precipitation": "precipitații foarte slabe",
     "possible-light-precipitation": "posibile precipitații slabe",

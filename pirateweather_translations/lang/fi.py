@@ -109,6 +109,7 @@ template = {
     "clear": "selkeää",
     "no-precipitation": "poutaa",
     "mixed-precipitation": "räntäsadetta",
+    "possible-mixed-precipitation": "räntäsateen mahdollisuus",
     "possible-very-light-precipitation": "heikon sateen mahdollisuus",
     "very-light-precipitation": "heikkoa sadetta",
     "possible-light-precipitation": "sadekuurojen mahdollisuus",

@@ -246,4 +246,8 @@ cases = {
         "sentence",
         ["for-rest-of-day", "medium-clouds"],
     ],
+    "സാധ്യമായ സമ്മിശ്രമായ വര്\u200dഷപാതം ദിവസം മുഴുവന്\u200d": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

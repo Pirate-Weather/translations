@@ -7,6 +7,7 @@ template = {
     "clear": "தெளிவு",
     "no-precipitation": "நீர்க்கசிவு இல்லை",
     "mixed-precipitation": "கலவையான நீர்க்கசிவு",
+    "possible-mixed-precipitation": "கலவையான நீர்க்கசிவுச் சாத்தியம்",
     "possible-very-light-precipitation": "மிக லேசான நீர்க்கசிவுச் சாத்தியம்",
     "very-light-precipitation": "லேசான நீர்க்கசிவு",
     "possible-light-precipitation": "லேசான நீர்க்கசிவுச் சாத்தியம்",

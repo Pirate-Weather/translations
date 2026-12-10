@@ -58,6 +58,7 @@ template = {
     "clear": "jasno",
     "no-precipitation": "brez padavin",
     "mixed-precipitation": "možne padavine",
+    "possible-mixed-precipitation": "možne so mešane padavine",
     "possible-very-light-precipitation": "možne so rahle padavine",
     "very-light-precipitation": "rahle padavine",
     "possible-light-precipitation": "možne so rahle padavine",

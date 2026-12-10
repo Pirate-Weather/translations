@@ -225,4 +225,8 @@ cases = {
         ],
     ],
     "ਜ੍ਯਾਦਾ ਬੱਦਲ ਹੋਣਾ ਬਾਕੀ ਦਿਨ": ["sentence", ["for-rest-of-day", "medium-clouds"]],
+    "ਸੰਭਾਵਿਤ ਮਿਕਸ-ਮੀਂਹ ਪੂਰਾ ਦਿਨ": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

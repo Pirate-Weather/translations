@@ -63,6 +63,7 @@ template = {
     "clear": "soilleir",
     "no-precipitation": "gun sileadh",
     "mixed-precipitation": "sileadh measgaichte",
+    "possible-mixed-precipitation": "ma dh'fhaoidte sileadh measgaichte",
     "possible-very-light-precipitation": "ma dh'fhaoidte gu sil i beagan",
     "very-light-precipitation": "sileadh glè aotrom",
     "possible-light-precipitation": "ma dh'fhaoidte gu sil i",

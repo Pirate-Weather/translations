@@ -254,4 +254,8 @@ cases = {
         "sentence",
         ["for-rest-of-day", "medium-clouds"],
     ],
+    "Ma dh'fhaoidte sileadh measgaichte fad an latha.": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

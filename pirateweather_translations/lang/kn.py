@@ -7,6 +7,7 @@ template = {
     "clear": "ಸ್ಪಷ್ಟ",
     "no-precipitation": "ಸೋರುವಿಕೆ ಇಲ್ಲ",
     "mixed-precipitation": "ಮಿಶ್ರಿತ ಸೋರುವಿಕೆ",
+    "possible-mixed-precipitation": "ಮಿಶ್ರಿತ ಸೋರುವಿಕೆ ಸಾಧ್ಯ",
     "possible-very-light-precipitation": "ಕಡಿಮೆಯಾದ ಸೋರುವಿಕೆ ಸಾಧ್ಯ",
     "very-light-precipitation": "ಕಡಿಮೆ ಸೋರುವಿಕೆ",
     "possible-light-precipitation": "ಕಡಿಮೆಯಾದ ಸೋರುವಿಕೆ ಸಾಧ್ಯ",

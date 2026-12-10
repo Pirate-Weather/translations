@@ -111,6 +111,7 @@ template = {
     "clear": "earclay",
     "no-precipitation": "onay ecipitationpray",
     "mixed-precipitation": "ixedmay ecipitationpray",
+    "possible-mixed-precipitation": "ossiblepay ixedmay ecipitationpray",
     "possible-very-light-precipitation": "ossiblepay ightlay ecipitationpray",
     "very-light-precipitation": "ightlay ecipitationpray",
     "possible-light-precipitation": "ossiblepay ightlay ecipitationpray",

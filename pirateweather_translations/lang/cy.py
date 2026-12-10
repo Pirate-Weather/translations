@@ -81,6 +81,7 @@ template = {
     "clear": "clir",
     "no-precipitation": "dim gwlybaniaeth",
     "mixed-precipitation": "gwlybaniaeth cymysg",
+    "possible-mixed-precipitation": "gwlybaniaeth cymysg yn bosib",
     "possible-very-light-precipitation": "gwlybaniaeth ysgafn yn bosib",
     "very-light-precipitation": "gwlybaniaeth ysgafn",
     "possible-light-precipitation": "gwlybaniaeth ysgafn yn bosib",

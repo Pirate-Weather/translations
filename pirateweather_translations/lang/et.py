@@ -117,6 +117,7 @@ template = {
     "clear": "selge",
     "no-precipitation": "kuiv",
     "mixed-precipitation": "erinevad sademed",
+    "possible-mixed-precipitation": "erinevate sademete võimalus",
     "possible-very-light-precipitation": "nõrga saju võimalus",
     "very-light-precipitation": "nõrk sadu",
     "possible-light-precipitation": "kerge saju võimalus",

@@ -249,4 +249,8 @@ cases = {
         "sentence",
         ["for-rest-of-day", "medium-clouds"],
     ],
+    "Πιθανός μικτός υετός κατά τη διάρκεια της ημέρας.": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

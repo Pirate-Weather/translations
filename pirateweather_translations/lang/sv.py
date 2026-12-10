@@ -151,6 +151,7 @@ template = {
     "clear": "klart",
     "no-precipitation": "ingen mätbar nederbörd",
     "mixed-precipitation": "blandad nederbörd",
+    "possible-mixed-precipitation": "möjligtvis blandad nederbörd",
     "possible-very-light-precipitation": "möjligtvis mycket lätt nederbörd",
     "very-light-precipitation": "mycket lätt nederbörd",
     "possible-light-precipitation": "möjligtvis lätt nederbörd",

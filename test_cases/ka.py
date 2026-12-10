@@ -235,4 +235,8 @@ cases = {
         "sentence",
         ["for-rest-of-day", "medium-clouds"],
     ],
+    "მოსალოდნელია ცვალებადი ნალექი მთელი დღის განმავლობაში.": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

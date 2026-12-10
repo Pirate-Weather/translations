@@ -52,6 +52,7 @@ template = {
     "clear": "vedro",
     "no-precipitation": "nema padalina",
     "mixed-precipitation": "mješavina padalina",
+    "possible-mixed-precipitation": "moguća mješavina padalina",
     "possible-very-light-precipitation": "moguće su slabe padaline",
     "very-light-precipitation": "slabe padaline",
     "possible-light-precipitation": "moguće su slabe padaline",

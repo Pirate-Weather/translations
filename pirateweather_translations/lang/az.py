@@ -63,6 +63,7 @@ template = {
     "clear": "buludsuz",
     "no-precipitation": "yağmursuz",
     "mixed-precipitation": "qarışıq yağış",
+    "possible-mixed-precipitation": "qarışıq yağış ehtimalı",
     "possible-very-light-precipitation": "yüngül yağış ehtimalı",
     "very-light-precipitation": "yüngül yağış",
     "possible-light-precipitation": "yüngül yağış ehtimalı",

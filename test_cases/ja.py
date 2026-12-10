@@ -226,4 +226,8 @@ cases = {
         ],
     ],
     "今日いっぱい曇り。": ["sentence", ["for-rest-of-day", "medium-clouds"]],
+    "一日中みぞれの可能性あり。": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

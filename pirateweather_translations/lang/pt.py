@@ -68,6 +68,7 @@ template = {
     "clear": "céu limpo",
     "no-precipitation": "sem precipitação",
     "mixed-precipitation": "aguaceiros mistos",
+    "possible-mixed-precipitation": "possibilidade de aguaceiros mistos",
     "possible-very-light-precipitation": "possibilidade de aguaceiros muito fracos",
     "very-light-precipitation": "aguaceiros muito fracos",
     "possible-light-precipitation": "possibilidade de aguaceiros fracos",

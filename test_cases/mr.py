@@ -233,4 +233,8 @@ cases = {
         ],
     ],
     "मुख्यतः ढगाळ उर्वरित दिवसासाठी": ["sentence", ["for-rest-of-day", "medium-clouds"]],
+    "मिश्र पर्जन्याची शक्यता दिवसासाठी": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

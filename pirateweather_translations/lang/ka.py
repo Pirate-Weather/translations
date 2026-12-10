@@ -17,6 +17,7 @@ template = {
     "clear": "მოწმენდილი",
     "no-precipitation": "უნალექო",
     "mixed-precipitation": "ცვალებადი ნალექი",
+    "possible-mixed-precipitation": "მოსალოდნელია ცვალებადი ნალექი",
     "possible-very-light-precipitation": "მოსალოდნელია სუსტი ნალექი",
     "very-light-precipitation": "სუსტი ნალექი",
     "possible-light-precipitation": "მოსალოდნელია მცირე ნალექი",

@@ -40,6 +40,7 @@ template = {
     "clear": "晴朗",
     "no-precipitation": "无降水",
     "mixed-precipitation": "多云转雨",
+    "possible-mixed-precipitation": "可能有混合降水",
     "possible-very-light-precipitation": "可能有少量降水",
     "very-light-precipitation": "少量降水",
     "possible-light-precipitation": "可能有少量降水",

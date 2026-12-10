@@ -209,6 +209,7 @@ template = {
     "clear": "bezchmurnie",
     "no-precipitation": "brak opadów",
     "mixed-precipitation": "przelotne opady",
+    "possible-mixed-precipitation": "możliwe przelotne opady",
     "possible-very-light-precipitation": "możliwe słabe opady",
     "very-light-precipitation": "słabe opady",
     "possible-light-precipitation": "możliwe niewielkie opady",

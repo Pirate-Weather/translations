@@ -112,6 +112,7 @@ template = {
     "clear": "skaidrs",
     "no-precipitation": "bez nokrišņiem",
     "mixed-precipitation": "jaukti nokrišņi",
+    "possible-mixed-precipitation": "iespējami jaukti nokrišņi",
     "possible-very-light-precipitation": "iespējami nelieli nokrišņi",
     "very-light-precipitation": "nelieli nokrišņi",
     "possible-light-precipitation": "iespējami nelieli nokrišņi",

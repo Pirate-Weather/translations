@@ -40,6 +40,7 @@ template = {
     "clear": "맑음",
     "no-precipitation": "강수 없음",
     "mixed-precipitation": "진눈깨비",
+    "possible-mixed-precipitation": "진눈깨비 가능성",
     "possible-very-light-precipitation": "아주 약한 강수 가능성",
     "very-light-precipitation": "아주 약한 강수",
     "possible-light-precipitation": "약한 강수 가능성",

@@ -241,4 +241,8 @@ cases = {
         "sentence",
         ["for-rest-of-day", "medium-clouds"],
     ],
+    "Během dne možnost smíšených srážek.": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

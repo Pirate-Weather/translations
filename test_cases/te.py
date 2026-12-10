@@ -231,4 +231,8 @@ cases = {
         "sentence",
         ["for-rest-of-day", "medium-clouds"],
     ],
+    "రోజు మొత్తం సంభవించే మిశ్రమ వర్షపాతం గానే ఉంటుంది": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

@@ -232,4 +232,8 @@ cases = {
         "sentence",
         ["for-rest-of-day", "medium-clouds"],
     ],
+    "Gün boyu qarışıq yağış ehtimalı olacaq.": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

@@ -62,6 +62,7 @@ template = {
     "clear": "cerah",
     "no-precipitation": "tidak hujan",
     "mixed-precipitation": "hujan ringan",
+    "possible-mixed-precipitation": "kemungkinan hujan campuran",
     "possible-very-light-precipitation": "kemungkinan hujan ringan",
     "very-light-precipitation": "hujan ringan",
     "possible-light-precipitation": "kemungkinan hujan ringan",

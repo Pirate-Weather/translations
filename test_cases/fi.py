@@ -244,4 +244,8 @@ cases = {
         "sentence",
         ["for-rest-of-day", "medium-clouds"],
     ],
+    "Räntäsateen mahdollisuus päivän aikana.": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

@@ -226,4 +226,8 @@ cases = {
         ],
     ],
     "남은 하루 동안 흐림": ["sentence", ["for-rest-of-day", "medium-clouds"]],
+    "온종일 진눈깨비 가능성": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }

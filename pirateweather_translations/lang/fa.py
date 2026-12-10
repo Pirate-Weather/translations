@@ -65,6 +65,7 @@ template = {
     "clear": "صاف",
     "no-precipitation": "بدون بارش",
     "mixed-precipitation": "بارش ترکیبی",
+    "possible-mixed-precipitation": "احتمال بارش ترکیبی",
     "possible-very-light-precipitation": "احتمال بارش بسیار پراکنده",
     "very-light-precipitation": "بارش بسیار پراکنده",
     "possible-light-precipitation": "احتمال بارش پراکنده",

@@ -92,6 +92,7 @@ template = {
     "clear": "açık hava",
     "no-precipitation": "yağış yok",
     "mixed-precipitation": "karışık yağış",
+    "possible-mixed-precipitation": "karışık yağış ihtimali",
     "possible-very-light-precipitation": "çok hafif yağış ihtimali",
     "very-light-precipitation": "çok hafif yağış",
     "possible-light-precipitation": "hafif yağış ihtimali",

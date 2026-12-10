@@ -234,4 +234,8 @@ cases = {
         ],
     ],
     "اجواء غائمة لبقية اليوم": ["sentence", ["for-rest-of-day", "medium-clouds"]],
+    "إحتمالية هطول أمطار وثلوج خلال اليوم": [
+        "sentence",
+        ["for-day", "possible-mixed-precipitation"],
+    ],
 }
